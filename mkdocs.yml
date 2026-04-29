@@ -1,0 +1,76 @@
+site_name: client-go handbook
+site_description: Technical documentation for client-go (repo-shaped)
+repo_url: https://github.com/kubernetes/client-go
+repo_name: kubernetes/client-go
+
+theme:
+  name: material
+  features:
+    - navigation.instant
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+    - search.suggest
+    - search.highlight
+  palette:
+    - scheme: default
+      primary: blue
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: blue
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+extra_css:
+  - assets/extra.css
+
+nav:
+  - Home: index.md
+  - Phase_1:
+      - Project_overview: project-overview.md
+      - Architecture: architecture.md
+  - Phase_2:
+      - Cache_deep_dive: tools/cache.md
+      - Workqueue_deep_dive: util/workqueue.md
+      - Workqueue_example: examples/workqueue.md
+  - Phase_3_Subpackages:
+      - kubernetes: kubernetes/README.md
+      - dynamic: dynamic/README.md
+      - discovery: discovery/README.md
+  - Phase_4_Foundations:
+      - rest: rest/README.md
+      - transport: transport/README.md
+      - informers: informers/README.md
+      - listers: listers/README.md
+      - testing: testing/README.md
+      - Leader_election_example: examples/leader-election.md
+      - Fake_client_example: examples/fake-client.md
+  - Phase_5_Advanced:
+      - Performance: performance/README.md
+      - Server_side_apply: server-side-apply/README.md
+      - Feature_gates: features/README.md
+      - OpenAPI: openapi/README.md
+      - Resilience: resilience/README.md
+      - Auth_and_security: auth-security/README.md
+  - Phase_6_Recipes:
+      - Glossary: glossary.md
+      - Typed_controller_skeleton: quickstarts/controller-skeleton.md
+      - Dynamic_controller_skeleton: quickstarts/dynamic-controller-skeleton.md

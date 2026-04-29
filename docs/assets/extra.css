@@ -1,0 +1,18 @@
+/* Keep styling minimal and readable. */
+
+:root {
+  --md-code-bg-color: rgba(127, 127, 127, 0.12);
+}
+
+/* Slightly widen content for diagram-heavy pages */
+.md-grid {
+  max-width: 1120px;
+}
+
+/* Make Mermaid blocks stand out */
+.mermaid {
+  background: var(--md-code-bg-color);
+  border-radius: 10px;
+  padding: 14px;
+  overflow-x: auto;
+}
